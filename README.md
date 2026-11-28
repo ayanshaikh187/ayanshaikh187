@@ -122,5 +122,5 @@ My approach is simple: **Learn. Build. Grow.**
 </p>
 
 <p align="center">
-  <b>Learn. Build. Grow.</b>
+  <b>Learn. Build. Grow..</b>
 </p>
